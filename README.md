@@ -1,3 +1,5 @@
+
+
 # Pojia / 破甲
 
 **Pojia** is an external OpenClaw session patcher built as a practical stack of:
@@ -34,7 +36,7 @@ Pojia 选择围绕 session JSONL 文件做外部处理，而不是直接改 Open
 - Detects assistant refusal/error text
 - Replaces matched text with a placeholder reply
 - Removes `errorMessage` on patched assistant messages
-- Creates `.bak` backups before writing
+- Creates timestamped `.bak` backups before writing
 - Runs continuously through systemd if desired
 - Can be controlled through a small skill wrapper
 
@@ -42,7 +44,7 @@ Pojia 选择围绕 session JSONL 文件做外部处理，而不是直接改 Open
 - 识别 assistant 的拒绝/错误文本
 - 将命中文本替换成占位回复
 - 对已 patch 的 assistant 消息移除 `errorMessage`
-- 写回前自动创建 `.bak` 备份
+- 写回前自动创建带时间戳的 `.bak` 备份
 - 如有需要可通过 systemd 常驻运行
 - 可通过一个小型控制 skill 操作
 
